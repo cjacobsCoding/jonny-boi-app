@@ -1,8 +1,19 @@
 {
  "samples": {
-  "attack_swing": [
-   "attack_swing_1.mp3",
-   "attack_swing_2.mp3"
+  "alt_bells": [
+   "alt_bells_1.mp3"
+  ],
+  "alt_drum": [
+   "alt_drum_1.mp3"
+  ],
+  "alt_fan": [
+   "alt_fan_1.mp3"
+  ],
+  "alt_swish": [
+   "alt_swish_1.mp3"
+  ],
+  "alt_win": [
+   "alt_win_1.mp3"
   ],
   "bead": [
    "bead_1.mp3",
@@ -18,11 +29,6 @@
    "card_flip_1.mp3",
    "card_flip_2.mp3"
   ],
-  "card_place": [
-   "card_place_1.mp3",
-   "card_place_2.mp3",
-   "card_place_3.mp3"
-  ],
   "card_shove": [
    "card_shove_1.mp3",
    "card_shove_2.mp3"
@@ -33,19 +39,10 @@
    "card_slide_3.mp3",
    "card_slide_4.mp3"
   ],
-  "card_thump": [
-   "card_thump_1.mp3",
-   "card_thump_2.mp3",
-   "card_thump_3.mp3"
-  ],
   "card_turn": [
    "card_turn_1.mp3",
    "card_turn_2.mp3",
    "card_turn_3.mp3"
-  ],
-  "cast_air": [
-   "cast_air_1.mp3",
-   "cast_air_2.mp3"
   ],
   "change": [
    "change_1.mp3"
@@ -54,26 +51,27 @@
    "fall_1.mp3",
    "fall_2.mp3"
   ],
-  "glint": [
-   "glint_1.mp3"
-  ],
-  "hit": [
-   "hit_1.mp3",
-   "hit_2.mp3",
-   "hit_3.mp3"
-  ],
   "hit_heavy": [
    "hit_heavy_1.mp3",
    "hit_heavy_2.mp3"
   ],
-  "life_down": [
-   "life_down_1.mp3"
-  ],
-  "life_up": [
-   "life_up_1.mp3"
-  ],
   "lose": [
    "lose_1.mp3"
+  ],
+  "old_hit": [
+   "old_hit_1.mp3"
+  ],
+  "old_land": [
+   "old_land_1.mp3"
+  ],
+  "old_life_down": [
+   "old_life_down_1.mp3"
+  ],
+  "old_reveal": [
+   "old_reveal_1.mp3"
+  ],
+  "old_token": [
+   "old_token_1.mp3"
   ],
   "settle": [
    "settle_1.mp3",
@@ -82,9 +80,6 @@
   "shield": [
    "shield_1.mp3",
    "shield_2.mp3"
-  ],
-  "shuffle": [
-   "shuffle_1.mp3"
   ],
   "spark": [
    "spark_1.mp3",
@@ -95,9 +90,6 @@
   ],
   "turn_yours": [
    "turn_yours_1.mp3"
-  ],
-  "win": [
-   "win_1.mp3"
   ]
  }
 }

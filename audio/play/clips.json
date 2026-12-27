@@ -1,12 +1,5 @@
 {
  "sources": {
-  "objects": {
-   "license": "CC0-1.0",
-   "author": "Kenney",
-   "credit": "Kenney, RPG Audio (books, knives, doors)",
-   "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
-   "page": "https://kenney.nl/assets/rpg-audio"
-  },
   "ours": {
    "license": "made by us",
    "author": "Slatewise",
@@ -20,6 +13,20 @@
    "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
    "page": "https://kenney.nl/assets/casino-audio"
   },
+  "jingles": {
+   "license": "CC0-1.0",
+   "author": "Kenney",
+   "credit": "Kenney, Music Jingles",
+   "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
+   "page": "https://kenney.nl/assets/music-jingles"
+  },
+  "objects": {
+   "license": "CC0-1.0",
+   "author": "Kenney",
+   "credit": "Kenney, RPG Audio (books, knives, doors)",
+   "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
+   "page": "https://kenney.nl/assets/rpg-audio"
+  },
   "impacts": {
    "license": "CC0-1.0",
    "author": "Kenney",
@@ -29,15 +36,22 @@
   }
  },
  "clips": {
-  "attack_swing_1.mp3": {
-   "seconds": 0.75,
+  "alt_bells_1.mp3": {
+   "seconds": 1.3,
    "lufs": -17.0,
-   "truePeakDb": -5.2,
+   "truePeakDb": -4.2,
    "from": [
     {
-     "source": "objects",
-     "file": "knifeSlice.ogg"
-    },
+     "source": "ours",
+     "file": "made.py bell"
+    }
+   ]
+  },
+  "alt_drum_1.mp3": {
+   "seconds": 0.8,
+   "lufs": -17.0,
+   "truePeakDb": -6.3,
+   "from": [
     {
      "source": "ours",
      "file": "made.py air"
@@ -48,22 +62,36 @@
     }
    ]
   },
-  "attack_swing_2.mp3": {
-   "seconds": 0.75,
-   "lufs": -17.0,
-   "truePeakDb": -5.6,
+  "alt_fan_1.mp3": {
+   "seconds": 1.143,
+   "lufs": -20.1,
+   "truePeakDb": -3.0,
    "from": [
     {
-     "source": "objects",
-     "file": "knifeSlice2.ogg"
-    },
+     "source": "cards",
+     "file": "cardFan2.ogg"
+    }
+   ]
+  },
+  "alt_swish_1.mp3": {
+   "seconds": 0.444,
+   "lufs": -17.0,
+   "truePeakDb": -4.9,
+   "from": [
     {
      "source": "ours",
      "file": "made.py air"
-    },
+    }
+   ]
+  },
+  "alt_win_1.mp3": {
+   "seconds": 0.771,
+   "lufs": -17.0,
+   "truePeakDb": -8.8,
+   "from": [
     {
-     "source": "ours",
-     "file": "made.py boom"
+     "source": "jingles",
+     "file": "jingles_PIZZA10.ogg"
     }
    ]
   },
@@ -163,39 +191,6 @@
     }
    ]
   },
-  "card_place_1.mp3": {
-   "seconds": 0.338,
-   "lufs": -21.9,
-   "truePeakDb": -3.0,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardPlace2.ogg"
-    }
-   ]
-  },
-  "card_place_2.mp3": {
-   "seconds": 0.571,
-   "lufs": -20.2,
-   "truePeakDb": -3.0,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardPlace3.ogg"
-    }
-   ]
-  },
-  "card_place_3.mp3": {
-   "seconds": 0.4,
-   "lufs": -19.9,
-   "truePeakDb": -3.0,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardPlace4.ogg"
-    }
-   ]
-  },
   "card_shove_1.mp3": {
    "seconds": 0.45,
    "lufs": -18.5,
@@ -262,63 +257,6 @@
     }
    ]
   },
-  "card_thump_1.mp3": {
-   "seconds": 0.502,
-   "lufs": -17.6,
-   "truePeakDb": -3.3,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardPlace1.ogg"
-    },
-    {
-     "source": "impacts",
-     "file": "*impact_wood_medium_000.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookPlace1.ogg"
-    }
-   ]
-  },
-  "card_thump_2.mp3": {
-   "seconds": 0.338,
-   "lufs": -20.8,
-   "truePeakDb": -3.0,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardPlace2.ogg"
-    },
-    {
-     "source": "impacts",
-     "file": "*impact_wood_medium_001.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookPlace2.ogg"
-    }
-   ]
-  },
-  "card_thump_3.mp3": {
-   "seconds": 0.571,
-   "lufs": -19.9,
-   "truePeakDb": -3.0,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardPlace3.ogg"
-    },
-    {
-     "source": "impacts",
-     "file": "*impact_wood_medium_002.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookPlace3.ogg"
-    }
-   ]
-  },
   "card_turn_1.mp3": {
    "seconds": 0.16,
    "lufs": -18.3,
@@ -349,44 +287,6 @@
     {
      "source": "cards",
      "file": "cardSlide1.ogg"
-    }
-   ]
-  },
-  "cast_air_1.mp3": {
-   "seconds": 1.25,
-   "lufs": -17.0,
-   "truePeakDb": -4.7,
-   "from": [
-    {
-     "source": "ours",
-     "file": "made.py air"
-    },
-    {
-     "source": "ours",
-     "file": "made.py choir"
-    },
-    {
-     "source": "ours",
-     "file": "made.py glitter"
-    }
-   ]
-  },
-  "cast_air_2.mp3": {
-   "seconds": 1.25,
-   "lufs": -17.0,
-   "truePeakDb": -5.1,
-   "from": [
-    {
-     "source": "ours",
-     "file": "made.py air"
-    },
-    {
-     "source": "ours",
-     "file": "made.py choir"
-    },
-    {
-     "source": "ours",
-     "file": "made.py glitter"
     }
    ]
   },
@@ -455,78 +355,6 @@
     }
    ]
   },
-  "glint_1.mp3": {
-   "seconds": 0.7,
-   "lufs": -17.0,
-   "truePeakDb": -6.2,
-   "from": [
-    {
-     "source": "ours",
-     "file": "made.py air"
-    },
-    {
-     "source": "ours",
-     "file": "made.py glitter"
-    }
-   ]
-  },
-  "hit_1.mp3": {
-   "seconds": 0.277,
-   "lufs": -17.0,
-   "truePeakDb": -3.2,
-   "from": [
-    {
-     "source": "impacts",
-     "file": "*impact_punch_medium_000.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookPlace1.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "chop.ogg"
-    }
-   ]
-  },
-  "hit_2.mp3": {
-   "seconds": 0.311,
-   "lufs": -17.1,
-   "truePeakDb": -3.3,
-   "from": [
-    {
-     "source": "impacts",
-     "file": "*impact_punch_medium_001.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookPlace2.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "chop.ogg"
-    }
-   ]
-  },
-  "hit_3.mp3": {
-   "seconds": 0.294,
-   "lufs": -17.2,
-   "truePeakDb": -3.2,
-   "from": [
-    {
-     "source": "impacts",
-     "file": "*impact_punch_medium_002.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookPlace3.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "chop.ogg"
-    }
-   ]
-  },
   "hit_heavy_1.mp3": {
    "seconds": 0.891,
    "lufs": -17.2,
@@ -581,44 +409,6 @@
     }
    ]
   },
-  "life_down_1.mp3": {
-   "seconds": 0.431,
-   "lufs": -18.0,
-   "truePeakDb": -3.3,
-   "from": [
-    {
-     "source": "impacts",
-     "file": "*impact_soft_medium_000.ogg"
-    },
-    {
-     "source": "impacts",
-     "file": "*impact_soft_medium_001.ogg"
-    },
-    {
-     "source": "objects",
-     "file": "bookClose.ogg"
-    }
-   ]
-  },
-  "life_up_1.mp3": {
-   "seconds": 1.35,
-   "lufs": -17.0,
-   "truePeakDb": -4.9,
-   "from": [
-    {
-     "source": "ours",
-     "file": "made.py choir"
-    },
-    {
-     "source": "ours",
-     "file": "made.py glitter"
-    },
-    {
-     "source": "ours",
-     "file": "made.py harp"
-    }
-   ]
-  },
   "lose_1.mp3": {
    "seconds": 2.9,
    "lufs": -17.0,
@@ -635,6 +425,61 @@
     {
      "source": "ours",
      "file": "made.py harp"
+    }
+   ]
+  },
+  "old_hit_1.mp3": {
+   "seconds": 0.114,
+   "lufs": -17.0,
+   "truePeakDb": -5.5,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py synth"
+    }
+   ]
+  },
+  "old_land_1.mp3": {
+   "seconds": 0.097,
+   "lufs": -17.0,
+   "truePeakDb": -7.2,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py synth"
+    }
+   ]
+  },
+  "old_life_down_1.mp3": {
+   "seconds": 0.231,
+   "lufs": -17.0,
+   "truePeakDb": -6.6,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py synth"
+    }
+   ]
+  },
+  "old_reveal_1.mp3": {
+   "seconds": 0.114,
+   "lufs": -17.0,
+   "truePeakDb": -7.6,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py synth"
+    }
+   ]
+  },
+  "old_token_1.mp3": {
+   "seconds": 0.213,
+   "lufs": -17.0,
+   "truePeakDb": -9.4,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py synth"
     }
    ]
   },
@@ -714,17 +559,6 @@
     }
    ]
   },
-  "shuffle_1.mp3": {
-   "seconds": 1.7,
-   "lufs": -19.2,
-   "truePeakDb": -3.0,
-   "from": [
-    {
-     "source": "cards",
-     "file": "cardShuffle.ogg"
-    }
-   ]
-  },
   "spark_1.mp3": {
    "seconds": 0.65,
    "lufs": -17.0,
@@ -782,29 +616,6 @@
     {
      "source": "ours",
      "file": "made.py bell"
-    },
-    {
-     "source": "ours",
-     "file": "made.py harp"
-    }
-   ]
-  },
-  "win_1.mp3": {
-   "seconds": 3.3,
-   "lufs": -17.0,
-   "truePeakDb": -5.2,
-   "from": [
-    {
-     "source": "ours",
-     "file": "made.py bell"
-    },
-    {
-     "source": "ours",
-     "file": "made.py boom"
-    },
-    {
-     "source": "ours",
-     "file": "made.py choir"
     },
     {
      "source": "ours",
