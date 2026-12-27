@@ -1,0 +1,816 @@
+{
+ "sources": {
+  "objects": {
+   "license": "CC0-1.0",
+   "author": "Kenney",
+   "credit": "Kenney, RPG Audio (books, knives, doors)",
+   "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
+   "page": "https://kenney.nl/assets/rpg-audio"
+  },
+  "ours": {
+   "license": "made by us",
+   "author": "Slatewise",
+   "credit": "Made for this app by its own sound code (scripts/sounds/made.py)",
+   "page": "apps/web/scripts/sounds/sounds-recipe.json"
+  },
+  "cards": {
+   "license": "CC0-1.0",
+   "author": "Kenney",
+   "credit": "Kenney, Casino Audio (cards, chips and dice on a table)",
+   "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
+   "page": "https://kenney.nl/assets/casino-audio"
+  },
+  "impacts": {
+   "license": "CC0-1.0",
+   "author": "Kenney",
+   "credit": "Kenney, Impact Sounds",
+   "licence_read": "2026-12-26, the CC0 1.0 text in the archive the clips were cut from",
+   "page": "https://kenney.nl/assets/impact-sounds"
+  }
+ },
+ "clips": {
+  "attack_swing_1.mp3": {
+   "seconds": 0.75,
+   "lufs": -17.0,
+   "truePeakDb": -5.2,
+   "from": [
+    {
+     "source": "objects",
+     "file": "knifeSlice.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py boom"
+    }
+   ]
+  },
+  "attack_swing_2.mp3": {
+   "seconds": 0.75,
+   "lufs": -17.0,
+   "truePeakDb": -5.6,
+   "from": [
+    {
+     "source": "objects",
+     "file": "knifeSlice2.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py boom"
+    }
+   ]
+  },
+  "bead_1.mp3": {
+   "seconds": 0.181,
+   "lufs": -17.5,
+   "truePeakDb": -3.1,
+   "from": [
+    {
+     "source": "cards",
+     "file": "chipsStack1.ogg"
+    }
+   ]
+  },
+  "bead_2.mp3": {
+   "seconds": 0.188,
+   "lufs": -18.9,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "chipLay2.ogg"
+    }
+   ]
+  },
+  "bead_3.mp3": {
+   "seconds": 0.174,
+   "lufs": -18.2,
+   "truePeakDb": -3.2,
+   "from": [
+    {
+     "source": "cards",
+     "file": "chipsStack5.ogg"
+    }
+   ]
+  },
+  "card_flick_1.mp3": {
+   "seconds": 0.3,
+   "lufs": -18.6,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide7.ogg"
+    }
+   ]
+  },
+  "card_flick_2.mp3": {
+   "seconds": 0.35,
+   "lufs": -19.1,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardShove3.ogg"
+    }
+   ]
+  },
+  "card_flick_3.mp3": {
+   "seconds": 0.523,
+   "lufs": -20.9,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide5.ogg"
+    }
+   ]
+  },
+  "card_flip_1.mp3": {
+   "seconds": 0.463,
+   "lufs": -18.4,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace2.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookFlip2.ogg"
+    }
+   ]
+  },
+  "card_flip_2.mp3": {
+   "seconds": 0.721,
+   "lufs": -19.5,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace3.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookFlip3.ogg"
+    }
+   ]
+  },
+  "card_place_1.mp3": {
+   "seconds": 0.338,
+   "lufs": -21.9,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace2.ogg"
+    }
+   ]
+  },
+  "card_place_2.mp3": {
+   "seconds": 0.571,
+   "lufs": -20.2,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace3.ogg"
+    }
+   ]
+  },
+  "card_place_3.mp3": {
+   "seconds": 0.4,
+   "lufs": -19.9,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace4.ogg"
+    }
+   ]
+  },
+  "card_shove_1.mp3": {
+   "seconds": 0.45,
+   "lufs": -18.5,
+   "truePeakDb": -3.1,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardShove2.ogg"
+    }
+   ]
+  },
+  "card_shove_2.mp3": {
+   "seconds": 0.45,
+   "lufs": -19.2,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardShove3.ogg"
+    }
+   ]
+  },
+  "card_slide_1.mp3": {
+   "seconds": 0.142,
+   "lufs": -17.5,
+   "truePeakDb": -3.2,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide1.ogg"
+    }
+   ]
+  },
+  "card_slide_2.mp3": {
+   "seconds": 0.451,
+   "lufs": -20.2,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide4.ogg"
+    }
+   ]
+  },
+  "card_slide_3.mp3": {
+   "seconds": 0.456,
+   "lufs": -20.4,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide6.ogg"
+    }
+   ]
+  },
+  "card_slide_4.mp3": {
+   "seconds": 0.583,
+   "lufs": -20.2,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide8.ogg"
+    }
+   ]
+  },
+  "card_thump_1.mp3": {
+   "seconds": 0.502,
+   "lufs": -17.6,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace1.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_wood_medium_000.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace1.ogg"
+    }
+   ]
+  },
+  "card_thump_2.mp3": {
+   "seconds": 0.338,
+   "lufs": -20.8,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace2.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_wood_medium_001.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace2.ogg"
+    }
+   ]
+  },
+  "card_thump_3.mp3": {
+   "seconds": 0.571,
+   "lufs": -19.9,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace3.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_wood_medium_002.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace3.ogg"
+    }
+   ]
+  },
+  "card_turn_1.mp3": {
+   "seconds": 0.16,
+   "lufs": -18.3,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide4.ogg"
+    }
+   ]
+  },
+  "card_turn_2.mp3": {
+   "seconds": 0.16,
+   "lufs": -21.1,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace2.ogg"
+    }
+   ]
+  },
+  "card_turn_3.mp3": {
+   "seconds": 0.127,
+   "lufs": -17.3,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardSlide1.ogg"
+    }
+   ]
+  },
+  "cast_air_1.mp3": {
+   "seconds": 1.25,
+   "lufs": -17.0,
+   "truePeakDb": -4.7,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    }
+   ]
+  },
+  "cast_air_2.mp3": {
+   "seconds": 1.25,
+   "lufs": -17.0,
+   "truePeakDb": -5.1,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    }
+   ]
+  },
+  "change_1.mp3": {
+   "seconds": 1.3,
+   "lufs": -17.0,
+   "truePeakDb": -4.9,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    }
+   ]
+  },
+  "fall_1.mp3": {
+   "seconds": 1.15,
+   "lufs": -17.1,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardShove4.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_soft_medium_000.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    }
+   ]
+  },
+  "fall_2.mp3": {
+   "seconds": 1.118,
+   "lufs": -17.2,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardShove2.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_soft_medium_001.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    }
+   ]
+  },
+  "glint_1.mp3": {
+   "seconds": 0.7,
+   "lufs": -17.0,
+   "truePeakDb": -6.2,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    }
+   ]
+  },
+  "hit_1.mp3": {
+   "seconds": 0.277,
+   "lufs": -17.0,
+   "truePeakDb": -3.2,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_punch_medium_000.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace1.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "chop.ogg"
+    }
+   ]
+  },
+  "hit_2.mp3": {
+   "seconds": 0.311,
+   "lufs": -17.1,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_punch_medium_001.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace2.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "chop.ogg"
+    }
+   ]
+  },
+  "hit_3.mp3": {
+   "seconds": 0.294,
+   "lufs": -17.2,
+   "truePeakDb": -3.2,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_punch_medium_002.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace3.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "chop.ogg"
+    }
+   ]
+  },
+  "hit_heavy_1.mp3": {
+   "seconds": 0.891,
+   "lufs": -17.2,
+   "truePeakDb": -3.2,
+   "from": [
+    {
+     "source": "cards",
+     "file": "dieThrow1.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_punch_heavy_000.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookClose.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "doorClose_4.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py boom"
+    }
+   ]
+  },
+  "hit_heavy_2.mp3": {
+   "seconds": 0.932,
+   "lufs": -17.2,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "cards",
+     "file": "dieThrow3.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_punch_heavy_001.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace1.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "doorClose_4.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py boom"
+    }
+   ]
+  },
+  "life_down_1.mp3": {
+   "seconds": 0.431,
+   "lufs": -18.0,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_soft_medium_000.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_soft_medium_001.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookClose.ogg"
+    }
+   ]
+  },
+  "life_up_1.mp3": {
+   "seconds": 1.35,
+   "lufs": -17.0,
+   "truePeakDb": -4.9,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    },
+    {
+     "source": "ours",
+     "file": "made.py harp"
+    }
+   ]
+  },
+  "lose_1.mp3": {
+   "seconds": 2.9,
+   "lufs": -17.0,
+   "truePeakDb": -5.7,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py boom"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    },
+    {
+     "source": "ours",
+     "file": "made.py harp"
+    }
+   ]
+  },
+  "settle_1.mp3": {
+   "seconds": 0.6,
+   "lufs": -20.2,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace3.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py bell"
+    }
+   ]
+  },
+  "settle_2.mp3": {
+   "seconds": 0.6,
+   "lufs": -20.8,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardPlace2.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py bell"
+    }
+   ]
+  },
+  "shield_1.mp3": {
+   "seconds": 0.598,
+   "lufs": -17.6,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_plate_medium_000.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_wood_medium_000.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace2.ogg"
+    }
+   ]
+  },
+  "shield_2.mp3": {
+   "seconds": 0.6,
+   "lufs": -17.8,
+   "truePeakDb": -3.3,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_plate_medium_001.ogg"
+    },
+    {
+     "source": "impacts",
+     "file": "*impact_wood_medium_001.ogg"
+    },
+    {
+     "source": "objects",
+     "file": "bookPlace3.ogg"
+    }
+   ]
+  },
+  "shuffle_1.mp3": {
+   "seconds": 1.7,
+   "lufs": -19.2,
+   "truePeakDb": -3.0,
+   "from": [
+    {
+     "source": "cards",
+     "file": "cardShuffle.ogg"
+    }
+   ]
+  },
+  "spark_1.mp3": {
+   "seconds": 0.65,
+   "lufs": -17.0,
+   "truePeakDb": -4.8,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    }
+   ]
+  },
+  "spark_2.mp3": {
+   "seconds": 0.65,
+   "lufs": -17.0,
+   "truePeakDb": -5.5,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py glitter"
+    }
+   ]
+  },
+  "turn_theirs_1.mp3": {
+   "seconds": 0.95,
+   "lufs": -17.0,
+   "truePeakDb": -4.8,
+   "from": [
+    {
+     "source": "impacts",
+     "file": "*impact_wood_light_000.ogg"
+    },
+    {
+     "source": "ours",
+     "file": "made.py harp"
+    }
+   ]
+  },
+  "turn_yours_1.mp3": {
+   "seconds": 1.5,
+   "lufs": -17.0,
+   "truePeakDb": -3.6,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py air"
+    },
+    {
+     "source": "ours",
+     "file": "made.py bell"
+    },
+    {
+     "source": "ours",
+     "file": "made.py harp"
+    }
+   ]
+  },
+  "win_1.mp3": {
+   "seconds": 3.3,
+   "lufs": -17.0,
+   "truePeakDb": -5.2,
+   "from": [
+    {
+     "source": "ours",
+     "file": "made.py bell"
+    },
+    {
+     "source": "ours",
+     "file": "made.py boom"
+    },
+    {
+     "source": "ours",
+     "file": "made.py choir"
+    },
+    {
+     "source": "ours",
+     "file": "made.py harp"
+    }
+   ]
+  }
+ }
+}
